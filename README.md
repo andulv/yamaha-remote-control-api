@@ -74,3 +74,11 @@ This package is typically added as a dev dependency and bundled at build time (e
 | Local source | `"yamaha-remote-control-api": "file:../yamaha-remote-control-api"` | Co-development (default) |
 | Local tarball | `"yamaha-remote-control-api": "file:./yamaha-remote-control-api-0.1.0.tgz"` | Testing a release |
 | Published | `"yamaha-remote-control-api": "^0.1.0"` | CI / stable builds |
+
+## AI Disclosure
+This library is a result of my experiments with various AI models using Github Copilot in VS Code.
+Started with cheapest models. Felt like slot machine coding. (One more prompt. If I write this word it surely will pay out). 
+GTP5 was more like vibe coding.
+Claude Opus 4.6 could probably do a better version  from scratch based on 1 sentence prompt and no instructions. But that is
+no fun and scales badly.
+Currently experimenting with instructions and plans to in order to enable cheapest models to produce value.
