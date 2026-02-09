@@ -1,0 +1,17 @@
+{
+  "name": "yamaha-remote-control-api",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc && gjs -m tests/unit-tests.js",
+    "build:notest": "tsc",
+    "build:pack": "npm run build && npm version patch && npm pack",
+    "build:publish": "npm run build && npm version patch && npm publish --access public"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.2"
+  }
+}
